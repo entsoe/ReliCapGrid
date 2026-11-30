@@ -7,6 +7,25 @@
 @prefix rdf:     <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix skos:    <http://www.w3.org/2004/02/skos/core#> .
 
+<https://energy.referencedata.eu/Activity-Collection/1.0>
+        rdf:type              dcat:Dataset;
+        dcterms:accessRights  <https://energy.referencedata.eu/Confidentiality/Public>;
+        dcterms:description   "Reference dataset containing recognized activity identities used to describe how network models and related data are generated, assessed, or exchanged."@en;
+        dcterms:hasPart <https://energy.referencedata.eu/Activity-Collection/1.0#Activity_collection>;
+        dcterms:identifier    "afab3d78-d706-466e-931a-db0bf847b904";
+        dcterms:issued        "2026-08-12T00:00:00Z";
+        dcterms:license       <https://creativecommons.org/licenses/by/4.0/>;
+        dcterms:publisher     <https://www.entsoe.eu/>;
+        dcterms:rights        "Copyright";
+        dcterms:rightsHolder  "ENTSO-E";
+        dcterms:title         "Activity-Collection_RD";
+        skos:definition       "Reference dataset listing recognized activity identities for use in provenance relationships, including prov:wasGeneratedBy."@en;
+        skos:prefLabel        "Energy Reference Data Activity Collection"@en;
+        adms:versionNotes     "Initial version of the Energy Reference Data Activity Collection generated as part of ReliCapGrid test dataset."@en;
+        dcat:isVersionOf      <https://energy.referencedata.eu/Activity-Collection>;
+        dcat:version          "1.0.0";
+        prov:generatedAtTime  "2026-08-12T00:00:00Z" .
+
 <https://energy.referencedata.eu/activity/VF-ER>
         rdf:type             provcim:Assessment;
         dcterms:description  "Verification results for Equipment Reliability (ER)."@en;
@@ -125,25 +144,6 @@
         dcterms:identifier   "edcd982f-495c-46b8-9b08-8155ffbc9a74";
         skos:notation        "AD-SSH";
         skos:prefLabel       "Assumption Definition - Steady State Hypothesis"@en .
-
-<https://energy.referencedata.eu/Activity-Collection/1.0>
-        rdf:type              dcat:Dataset;
-        dcterms:accessRights  <https://energy.referencedata.eu/Confidentiality/Public>;
-        dcterms:description   "Reference dataset containing recognized activity identities used to describe how network models and related data are generated, assessed, or exchanged."@en;
-        dcterms:hasPart       <https://energy.referencedata.eu/ActivityScheme/NCP/1.0#collection_ncp_activity>;     ###verify this relationship before removing the old Activity Scheme ###
-        dcterms:identifier    "afab3d78-d706-466e-931a-db0bf847b904";
-        dcterms:issued        "2026-08-12T00:00:00Z";
-        dcterms:license       <https://creativecommons.org/licenses/by/4.0/>;
-        dcterms:publisher     <https://www.entsoe.eu/>;
-        dcterms:rights        "Copyright";
-        dcterms:rightsHolder  "ENTSO-E";
-        dcterms:title         "Activity-Collection_RD";
-        skos:definition       "Reference dataset listing recognized activity identities for use in provenance relationships, including prov:wasGeneratedBy."@en;
-        skos:prefLabel        "Energy Reference Data Activity Collection"@en;
-        adms:versionNotes     "Initial version of the Energy Reference Data Activity Collection generated as part of ReliCapGrid test dataset."@en;
-        dcat:isVersionOf      <https://energy.referencedata.eu/Activity-Collection>;
-        dcat:version          "1.0.0";
-        prov:generatedAtTime  "2026-08-12T00:00:00Z" .
 
 <https://energy.referencedata.eu/activity/AC-MA>
         rdf:type             provcim:Modeling;
@@ -488,7 +488,7 @@
         skos:notation        "RES-AS";
         skos:prefLabel       "Response - Availability Schedule"@en .
 
-<https://energy.referencedata.eu/ActivityScheme/NCP/1.0#collection_ncp_activity>
+<https://energy.referencedata.eu/Activity-Collection/1.0#Activity_collection>
         rdf:type            prov:Collection;
         dcterms:description "Collection of recognized activity identities used for provenance tracking in Network Code Profiles (NCP)."@en;
         dcterms:identifier  "209d3b30-a355-4e1e-a831-c11c3eb514d7";

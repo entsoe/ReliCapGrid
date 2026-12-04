@@ -21,27 +21,17 @@ PREFIX xsd:     <http://www.w3.org/2001/XMLSchema#>
         dcterms:spatial       <urn:placeholder:spatial>;
         dcterms:title         "Test-Frame-Collection-ReliCapGrid_RD";
         dcterms:type          <https://energy.referencedata.eu/type/CIM-PowerSystemModel>;
-        dcat:distribution     <urn:uuid:29ba7c1d-8912-4943-bd48-e50328cd6f59>;
+        dcat:distribution     <urn:uuid:55eded40-f596-4da2-a946-bc7790757e86>;
         dcat:isVersionOf      <https://energy.referencedata.eu/Frame-Collection-ReliCapGrid>;
         dcat:version          "1.0.0" .
 
-<urn:uuid:384f9d5b-081b-4ddd-85d5-5e9fe1b50b56>
+<urn:uuid:db5d65b5-b85e-45a4-938a-a4d17c473c9f>
         rdf:type               dcat:Distribution;
-        dcterms:description    "Reference dataset containing license concepts for use with dcterms:license on datasets and distributions. The scheme distinguishes between fully open, non-commercial, restricted derivation, restricted share-alike derivation, and informational-use-only license patterns."@en;
-        dcat:accessURL         <file:cimxml/LicenseScheme_RD.xml>;
-        dcat:isDistributionOf  <https://energy.referencedata.eu/LicenseScheme/NCP/1.0>;
+        dcterms:description    "\"ConformTo Collection that identifies the vocabulary version and profiles that are part of the release, in addition to identifying profile conformance to a previous vocabulary version.\"@en";
+        dcat:accessURL         <file:cimxml/ConformTo-Collection-NCP-2-5_RD.xml>;
+        dcat:isDistributionOf  <https://energy.referencedata.eu/ConformTo-Collection/NCP/2.5>;
         dcat:mediaType         <http://www.iana.org/assignments/media-types/application/rdf+xml>;
-        prov:generatedAtTime   "2026-03-22T00:00:00Z"^^xsd:dateTimeStamp;
-        prov:wasGeneratedBy    <https://energy.referencedata.eu/Test/Action/PlaceholderGeneration> .
-
-<urn:uuid:4a5ab356-1244-47ad-b3ef-043d93971a13>
-        rdf:type               dcat:Distribution;
-        dcterms:conformsTo     <http://iec.ch/TC57/CIM100> , <https://cim.ucaiug.io/ns/17.2> , <https://cim4.eu/ns/nc/2.4>;
-        dcterms:description    "Reference data for the property reference."@en;
-        dcat:accessURL         <file:cimxml/PropertyReference-ReferenceData.xml>;
-        dcat:isDistributionOf  <https://energy.referencedata.eu/PropertyReference/NCP/5.1.0>;
-        dcat:mediaType         <http://www.iana.org/assignments/media-types/application/rdf+xml>;
-        prov:generatedAtTime   "2026-08-09T10:00:00Z"^^xsd:dateTimeStamp;
+        prov:generatedAtTime   "2026-08-12T10:00:00Z"^^xsd:dateTimeStamp;
         prov:wasGeneratedBy    <https://energy.referencedata.eu/Test/Action/PlaceholderGeneration> .
 
 <https://energy.referencedata.eu/ConformTo-Collection/NCP/2.5>
@@ -57,7 +47,7 @@ PREFIX xsd:     <http://www.w3.org/2001/XMLSchema#>
         dcterms:spatial       <urn:placeholder:spatial>;
         dcterms:title         "ConformTo-Collection-NCP-2-5_RD";
         dcterms:type          <https://energy.referencedata.eu/type/CIM-PowerSystemModel>;
-        dcat:distribution     <urn:uuid:a9246811-2ae9-43d3-a263-a90014db351a>;
+        dcat:distribution     <urn:uuid:db5d65b5-b85e-45a4-938a-a4d17c473c9f>;
         dcat:isVersionOf      <https://energy.referencedata.eu/ConformTo-Collection/NCP>;
         dcat:version          "1.0.0" .
 
@@ -74,33 +64,15 @@ PREFIX xsd:     <http://www.w3.org/2001/XMLSchema#>
         dcterms:spatial       <urn:placeholder:spatial>;
         dcterms:title         "Test-Model-Collection-ReliCapGrid_RD";
         dcterms:type          <https://energy.referencedata.eu/type/CIM-PowerSystemModel>;
-        dcat:distribution     <urn:uuid:9420cc30-7164-4c74-a588-bb63da750354>;
+        dcat:distribution     <urn:uuid:3bd47ec3-9efa-457e-89e8-e8c89bcd823f>;
         dcat:isVersionOf      <https://energy.referencedata.eu/test/Model-Collection-ReliCapGrid>;
         dcat:version          "1.0.0" .
 
-<urn:uuid:a9246811-2ae9-43d3-a263-a90014db351a>
+<urn:uuid:55eded40-f596-4da2-a946-bc7790757e86>
         rdf:type               dcat:Distribution;
-        dcterms:description    "\"ConformTo Collection that identifies the vocabulary version and profiles that are part of the release, in addition to identifying profile conformance to a previous vocabulary version.\"@en";
-        dcat:accessURL         <file:cimxml/ConformTo-Collection-NCP-2-5_RD.xml>;
-        dcat:isDistributionOf  <https://energy.referencedata.eu/ConformTo-Collection/NCP/2.5>;
-        dcat:mediaType         <http://www.iana.org/assignments/media-types/application/rdf+xml>;
-        prov:generatedAtTime   "2026-08-12T10:00:00Z"^^xsd:dateTimeStamp;
-        prov:wasGeneratedBy    <https://energy.referencedata.eu/Test/Action/PlaceholderGeneration> .
-
-<urn:uuid:9420cc30-7164-4c74-a588-bb63da750354>
-        rdf:type               dcat:Distribution;
-        dcterms:description    "Reference dataset containing recognized abstract CIM model identities for use in dataset versioning, provenance, and cataloguing."@en;
-        dcat:accessURL         <file:cimxml/Test-Model-Collection-ReliCapGrid_RD.xml>;
-        dcat:isDistributionOf  <https://energy.referencedata.eu/test/Model-Collection-ReliCapGrid/NCP/1.0>;
-        dcat:mediaType         <http://www.iana.org/assignments/media-types/application/rdf+xml>;
-        prov:generatedAtTime   "2026-08-08T00:00:00Z"^^xsd:dateTimeStamp;
-        prov:wasGeneratedBy    <https://energy.referencedata.eu/Test/Action/PlaceholderGeneration> .
-
-<urn:uuid:c846d61f-e68c-482e-95ba-ec46522569ce>
-        rdf:type               dcat:Distribution;
-        dcterms:description    "Reference dataset containing recognized party identities for use in publisher, authority, and provenance references."@en;
-        dcat:accessURL         <file:cimxml/Test-Party-Collection-ReliCapGrid_RD.xml>;
-        dcat:isDistributionOf  <https://energy.referencedata.eu/test/Party-Collection-ReliCapGrid/NCP/1.0>;
+        dcterms:description    "Reference dataset containing recognized frame identities for use area of responsebility."@en;
+        dcat:accessURL         <file:cimxml/Test-Frame-Collection-ReliCapGrid_RD.xml>;
+        dcat:isDistributionOf  <https://energy.referencedata.eu/Frame-Collection-ReliCapGrid/NCP/1.0>;
         dcat:mediaType         <http://www.iana.org/assignments/media-types/application/rdf+xml>;
         prov:generatedAtTime   "2026-08-08T00:00:00Z"^^xsd:dateTimeStamp;
         prov:wasGeneratedBy    <https://energy.referencedata.eu/Test/Action/PlaceholderGeneration> .
@@ -118,34 +90,8 @@ PREFIX xsd:     <http://www.w3.org/2001/XMLSchema#>
         dcterms:spatial       <urn:placeholder:spatial>;
         dcterms:title         "ConfidentialityScheme_NCP_v1.0";
         dcterms:type          <https://energy.referencedata.eu/type/CIM-PowerSystemModel>;
-        dcat:distribution     <urn:uuid:64c3998a-b145-4b80-afc4-67d00d53e44b>;
+        dcat:distribution     <urn:uuid:a907b1e9-128b-495e-a6d6-437674d64af1>;
         dcat:isVersionOf      <https://energy.referencedata.eu/Confidentiality/>;
-        dcat:version          "1.0.0" .
-
-<urn:uuid:64c3998a-b145-4b80-afc4-67d00d53e44b>
-        rdf:type               dcat:Distribution;
-        dcterms:description    "Reference dataset containing confidentiality and access-right statements for energy and power system datasets. The dataset is intended for use with dcterms:accessRights and aligns where possible with the Publications Office of the European Union access-right authority table."@en;
-        dcat:accessURL         <file:cimxml/ConfidentialityScheme_RD.xml>;
-        dcat:isDistributionOf  <https://energy.referencedata.eu/ConfidentialityScheme/NCP/1.0>;
-        dcat:mediaType         <http://www.iana.org/assignments/media-types/application/rdf+xml>;
-        prov:generatedAtTime   "2026-03-22T00:00:00Z"^^xsd:dateTimeStamp;
-        prov:wasGeneratedBy    <https://energy.referencedata.eu/Test/Action/PlaceholderGeneration> .
-
-<https://energy.referencedata.eu/Activity-Collection/1.0>
-        rdf:type              dcat:Dataset;
-        dcterms:accessRights  <https://energy.referencedata.eu/Confidentiality/Public>;
-        dcterms:description   "\"Reference dataset containing recognized activity identities for use in provenance references.\"@en";
-        dcterms:identifier    "afab3d78-d706-466e-931a-db0bf847b904";
-        dcterms:issued        "2026-08-12T00:00:00Z"^^xsd:dateTime;
-        dcterms:license       <https://creativecommons.org/licenses/by/4.0/>;
-        dcterms:publisher     <https://www.entsoe.eu/>;
-        dcterms:rights        "Copyright";
-        dcterms:rightsHolder  "ENTSO-E";
-        dcterms:spatial       <urn:placeholder:spatial>;
-        dcterms:title         "Activity-Collection_RD";
-        dcterms:type          <https://energy.referencedata.eu/type/CIM-PowerSystemModel>;
-        dcat:distribution     <urn:uuid:416218fb-64de-4327-a45b-1ce6c5dd554f>;
-        dcat:isVersionOf      <https://energy.referencedata.eu/Activity-Collection>;
         dcat:version          "1.0.0" .
 
 <https://energy.referencedata.eu/LicenseScheme/NCP/1.0>
@@ -161,8 +107,34 @@ PREFIX xsd:     <http://www.w3.org/2001/XMLSchema#>
         dcterms:spatial       <urn:placeholder:spatial>;
         dcterms:title         "LicenseScheme-NCP-1.0";
         dcterms:type          <https://energy.referencedata.eu/type/CIM-PowerSystemModel>;
-        dcat:distribution     <urn:uuid:384f9d5b-081b-4ddd-85d5-5e9fe1b50b56>;
+        dcat:distribution     <urn:uuid:eabfc024-200f-4a0f-821e-1e345e990562>;
         dcat:isVersionOf      <https://energy.referencedata.eu/LicenseScheme>;
+        dcat:version          "1.0.0" .
+
+<urn:uuid:a907b1e9-128b-495e-a6d6-437674d64af1>
+        rdf:type               dcat:Distribution;
+        dcterms:description    "Reference dataset containing confidentiality and access-right statements for energy and power system datasets. The dataset is intended for use with dcterms:accessRights and aligns where possible with the Publications Office of the European Union access-right authority table."@en;
+        dcat:accessURL         <file:cimxml/ConfidentialityScheme_RD.xml>;
+        dcat:isDistributionOf  <https://energy.referencedata.eu/ConfidentialityScheme/NCP/1.0>;
+        dcat:mediaType         <http://www.iana.org/assignments/media-types/application/rdf+xml>;
+        prov:generatedAtTime   "2026-03-22T00:00:00Z"^^xsd:dateTimeStamp;
+        prov:wasGeneratedBy    <https://energy.referencedata.eu/Test/Action/PlaceholderGeneration> .
+
+<https://energy.referencedata.eu/Activity-Collection/1.0>
+        rdf:type              dcat:Dataset;
+        dcterms:accessRights  <https://energy.referencedata.eu/Confidentiality/Public>;
+        dcterms:description   "Reference dataset containing recognized activity identities used to describe how network models and related data are generated, assessed, or exchanged."@en;
+        dcterms:identifier    "afab3d78-d706-466e-931a-db0bf847b904";
+        dcterms:issued        "2026-08-12T00:00:00Z"^^xsd:dateTime;
+        dcterms:license       <https://creativecommons.org/licenses/by/4.0/>;
+        dcterms:publisher     <https://www.entsoe.eu/>;
+        dcterms:rights        "Copyright";
+        dcterms:rightsHolder  "ENTSO-E";
+        dcterms:spatial       <urn:placeholder:spatial>;
+        dcterms:title         "Activity-Collection_RD";
+        dcterms:type          <https://energy.referencedata.eu/type/CIM-PowerSystemModel>;
+        dcat:distribution     <urn:uuid:0b863092-1f8f-40b1-949d-c75662a03d8d>;
+        dcat:isVersionOf      <https://energy.referencedata.eu/Activity-Collection>;
         dcat:version          "1.0.0" .
 
 <https://energy.referencedata.eu/PropertyReference/NCP/5.1.0>
@@ -179,10 +151,19 @@ PREFIX xsd:     <http://www.w3.org/2001/XMLSchema#>
         dcterms:spatial       <urn:placeholder:spatial>;
         dcterms:title         "PropertyReference-NCP-5-1-0_RD";
         dcterms:type          <https://energy.referencedata.eu/type/CIM-PowerSystemModel>;
-        dcat:distribution     <urn:uuid:4a5ab356-1244-47ad-b3ef-043d93971a13>;
+        dcat:distribution     <urn:uuid:5b0a9907-b3b3-4785-8362-799a7ce11b41>;
         dcat:isVersionOf      <https://energy.referencedata.eu/PropertyReference/NCP>;
         dcat:startDate        "2026-08-09T10:00:00Z"^^xsd:dateTime;
         dcat:version          "5.1.0" .
+
+<urn:uuid:eabfc024-200f-4a0f-821e-1e345e990562>
+        rdf:type               dcat:Distribution;
+        dcterms:description    "Reference dataset containing license concepts for use with dcterms:license on datasets and distributions. The scheme distinguishes between fully open, non-commercial, restricted derivation, restricted share-alike derivation, and informational-use-only license patterns."@en;
+        dcat:accessURL         <file:cimxml/LicenseScheme_RD.xml>;
+        dcat:isDistributionOf  <https://energy.referencedata.eu/LicenseScheme/NCP/1.0>;
+        dcat:mediaType         <http://www.iana.org/assignments/media-types/application/rdf+xml>;
+        prov:generatedAtTime   "2026-03-22T00:00:00Z"^^xsd:dateTimeStamp;
+        prov:wasGeneratedBy    <https://energy.referencedata.eu/Test/Action/PlaceholderGeneration> .
 
 <https://energy.referencedata.eu/test/Party-Collection-ReliCapGrid/NCP/1.0>
         rdf:type              dcat:Dataset;
@@ -197,41 +178,60 @@ PREFIX xsd:     <http://www.w3.org/2001/XMLSchema#>
         dcterms:spatial       <urn:placeholder:spatial>;
         dcterms:title         "Test-Party-Collection-ReliCapGrid_RD";
         dcterms:type          <https://energy.referencedata.eu/type/CIM-PowerSystemModel>;
-        dcat:distribution     <urn:uuid:c846d61f-e68c-482e-95ba-ec46522569ce>;
+        dcat:distribution     <urn:uuid:ac43519e-7049-44e3-af72-55cf60d0dbb9>;
         dcat:isVersionOf      <https://energy.referencedata.eu/test/Party-Collection-ReliCapGrid>;
         dcat:version          "1.0.0" .
 
-<urn:uuid:29ba7c1d-8912-4943-bd48-e50328cd6f59>
-        rdf:type               dcat:Distribution;
-        dcterms:description    "Reference dataset containing recognized frame identities for use area of responsebility."@en;
-        dcat:accessURL         <file:cimxml/Test-Frame-Collection-ReliCapGrid_RD.xml>;
-        dcat:isDistributionOf  <https://energy.referencedata.eu/Frame-Collection-ReliCapGrid/NCP/1.0>;
-        dcat:mediaType         <http://www.iana.org/assignments/media-types/application/rdf+xml>;
-        prov:generatedAtTime   "2026-08-08T00:00:00Z"^^xsd:dateTimeStamp;
-        prov:wasGeneratedBy    <https://energy.referencedata.eu/Test/Action/PlaceholderGeneration> .
-
-<urn:uuid:7f6eb0d2-48ef-4d0d-bf57-12d10442f764>
+<urn:uuid:6b5907b9-c61f-4881-8701-3a6fb66f25b4>
         rdf:type              dcat:Catalog;
         dcterms:accessRights  <https://energy.referencedata.eu/Confidentiality/Public>;
-        dcterms:conformsTo    <https://cim.ucaiug.io/ns/17.2> , <http://iec.ch/TC57/CIM100> , <https://cim4.eu/ns/nc/2.4>;
+        dcterms:conformsTo    <http://iec.ch/TC57/CIM100> , <https://cim4.eu/ns/nc/2.4> , <https://cim.ucaiug.io/ns/17.2>;
         dcterms:description   ""@en;
-        dcterms:identifier    "7f6eb0d2-48ef-4d0d-bf57-12d10442f764";
-        dcterms:issued        "2026-08-09T10:00:00Z"^^xsd:dateTime , "2026-08-12T00:00:00Z"^^xsd:dateTime , "2026-08-12T10:00:00Z"^^xsd:dateTime , "2026-03-22T00:00:00Z"^^xsd:dateTime , "2026-08-08T00:00:00Z"^^xsd:dateTime;
+        dcterms:identifier    "6b5907b9-c61f-4881-8701-3a6fb66f25b4";
+        dcterms:issued        "2026-03-22T00:00:00Z"^^xsd:dateTime , "2026-08-09T10:00:00Z"^^xsd:dateTime , "2026-08-12T00:00:00Z"^^xsd:dateTime , "2026-08-08T00:00:00Z"^^xsd:dateTime , "2026-08-12T10:00:00Z"^^xsd:dateTime;
         dcterms:license       <https://creativecommons.org/licenses/by/4.0/>;
-        dcterms:publisher     <https://www.entsoe.eu/> , <https://energy.referencedata.eu/ENTSO-E>;
+        dcterms:publisher     <https://energy.referencedata.eu/ENTSO-E> , <https://www.entsoe.eu/>;
         dcterms:rights        "Copyright";
         dcterms:rightsHolder  "ENTSO-E";
         dcterms:spatial       <urn:placeholder:spatial>;
         dcterms:title         "Manifest";
         adms:versionNotes     "Placeholder version notes."@en;
-        dcat:dataset          <https://energy.referencedata.eu/PropertyReference/NCP/5.1.0> , <https://energy.referencedata.eu/ConfidentialityScheme/NCP/1.0> , <https://energy.referencedata.eu/ConformTo-Collection/NCP/2.5> , <https://energy.referencedata.eu/test/Party-Collection-ReliCapGrid/NCP/1.0> , <https://energy.referencedata.eu/Activity-Collection/1.0> , <https://energy.referencedata.eu/Frame-Collection-ReliCapGrid/NCP/1.0> , <https://energy.referencedata.eu/test/Model-Collection-ReliCapGrid/NCP/1.0> , <https://energy.referencedata.eu/LicenseScheme/NCP/1.0>;
-        dcat:version          "5.1.0" , "1.0.0" .
+        dcat:dataset          <https://energy.referencedata.eu/Activity-Collection/1.0> , <https://energy.referencedata.eu/Frame-Collection-ReliCapGrid/NCP/1.0> , <https://energy.referencedata.eu/ConfidentialityScheme/NCP/1.0> , <https://energy.referencedata.eu/ConformTo-Collection/NCP/2.5> , <https://energy.referencedata.eu/PropertyReference/NCP/5.1.0> , <https://energy.referencedata.eu/LicenseScheme/NCP/1.0> , <https://energy.referencedata.eu/test/Model-Collection-ReliCapGrid/NCP/1.0> , <https://energy.referencedata.eu/test/Party-Collection-ReliCapGrid/NCP/1.0>;
+        dcat:version          "1.0.0" , "5.1.0" .
 
-<urn:uuid:416218fb-64de-4327-a45b-1ce6c5dd554f>
+<urn:uuid:5b0a9907-b3b3-4785-8362-799a7ce11b41>
         rdf:type               dcat:Distribution;
-        dcterms:description    "\"Reference dataset containing recognized activity identities for use in provenance references.\"@en";
+        dcterms:conformsTo     <http://iec.ch/TC57/CIM100> , <https://cim4.eu/ns/nc/2.4> , <https://cim.ucaiug.io/ns/17.2>;
+        dcterms:description    "Reference data for the property reference."@en;
+        dcat:accessURL         <file:cimxml/PropertyReference-ReferenceData.xml>;
+        dcat:isDistributionOf  <https://energy.referencedata.eu/PropertyReference/NCP/5.1.0>;
+        dcat:mediaType         <http://www.iana.org/assignments/media-types/application/rdf+xml>;
+        prov:generatedAtTime   "2026-08-09T10:00:00Z"^^xsd:dateTimeStamp;
+        prov:wasGeneratedBy    <https://energy.referencedata.eu/Test/Action/PlaceholderGeneration> .
+
+<urn:uuid:3bd47ec3-9efa-457e-89e8-e8c89bcd823f>
+        rdf:type               dcat:Distribution;
+        dcterms:description    "Reference dataset containing recognized abstract CIM model identities for use in dataset versioning, provenance, and cataloguing."@en;
+        dcat:accessURL         <file:cimxml/Test-Model-Collection-ReliCapGrid_RD.xml>;
+        dcat:isDistributionOf  <https://energy.referencedata.eu/test/Model-Collection-ReliCapGrid/NCP/1.0>;
+        dcat:mediaType         <http://www.iana.org/assignments/media-types/application/rdf+xml>;
+        prov:generatedAtTime   "2026-08-08T00:00:00Z"^^xsd:dateTimeStamp;
+        prov:wasGeneratedBy    <https://energy.referencedata.eu/Test/Action/PlaceholderGeneration> .
+
+<urn:uuid:0b863092-1f8f-40b1-949d-c75662a03d8d>
+        rdf:type               dcat:Distribution;
+        dcterms:description    "Reference dataset containing recognized activity identities used to describe how network models and related data are generated, assessed, or exchanged."@en;
         dcat:accessURL         <file:cimxml/Activity-Collection_RD.xml>;
         dcat:isDistributionOf  <https://energy.referencedata.eu/Activity-Collection/1.0>;
         dcat:mediaType         <http://www.iana.org/assignments/media-types/application/rdf+xml>;
         prov:generatedAtTime   "2026-08-12T00:00:00Z"^^xsd:dateTimeStamp;
+        prov:wasGeneratedBy    <https://energy.referencedata.eu/Test/Action/PlaceholderGeneration> .
+
+<urn:uuid:ac43519e-7049-44e3-af72-55cf60d0dbb9>
+        rdf:type               dcat:Distribution;
+        dcterms:description    "Reference dataset containing recognized party identities for use in publisher, authority, and provenance references."@en;
+        dcat:accessURL         <file:cimxml/Test-Party-Collection-ReliCapGrid_RD.xml>;
+        dcat:isDistributionOf  <https://energy.referencedata.eu/test/Party-Collection-ReliCapGrid/NCP/1.0>;
+        dcat:mediaType         <http://www.iana.org/assignments/media-types/application/rdf+xml>;
+        prov:generatedAtTime   "2026-08-08T00:00:00Z"^^xsd:dateTimeStamp;
         prov:wasGeneratedBy    <https://energy.referencedata.eu/Test/Action/PlaceholderGeneration> .
